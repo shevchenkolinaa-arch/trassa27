@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trassa27.ru/sitemap.xml
