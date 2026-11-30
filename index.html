@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ТРАССА27 — грузоперевозки в Хабаровске и по всему Дальнему Востоку</title>
+<meta name="description" content="Квартирные и офисные переезды, вывоз строительного мусора, доставка стройматериалов в Хабаровске. Газели и грузовики 2, 3, 5 и 10 тонн. Трезвые грузчики. Доставка по всему Дальнему Востоку. Работаем по договору.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#0f110e;--ink2:#171a15;--bone:#ece6d6;--mute:#8d9184;--line:#2a2e26;--hot:#ff5b1f;--hot2:#ffb38f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.55 'Golos Text',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Unbounded','Arial Black',sans-serif;font-weight:500;letter-spacing:-.03em;line-height:1}
+a{color:inherit;text-decoration:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+section,footer{position:relative;z-index:1}
+.solid{background:var(--ink)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+header{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);mix-blend-mode:normal}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:700 18px 'Unbounded',sans-serif;letter-spacing:-.04em}
+.logo b{color:var(--hot);font-weight:700}
+.navr{display:flex;gap:28px;align-items:center;font-size:14px}
+.navr a.l{color:var(--mute);transition:.2s}.navr a.l:hover{color:var(--bone)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--hot);color:#140a05;font-weight:600;padding:15px 26px;border-radius:100px;transition:.25s;font-size:15px}
+.btn:hover{transform:translateY(-2px);background:var(--hot2)}
+.btn.ghost{background:none;color:var(--bone);border:1px solid #4a4f43}.btn.ghost:hover{border-color:var(--bone);background:none}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 7vh}
+.tag{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;gap:12px;align-items:center;margin-bottom:28px}
+.tag::before{content:"";width:36px;height:1px;background:var(--hot)}
+.hero h1{font-size:clamp(28px,5.4vw,84px);max-width:none;line-height:1.04}
+.hero h1 em{font-style:normal;color:var(--hot)}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.08em}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.pills span{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--bone);border:1px solid #3a3e34;background:rgba(15,17,14,.8);padding:10px 18px;border-radius:100px}
+.pills span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 4px rgba(255,91,31,.2)}
+.hero p.lead{max-width:30em;margin:30px 0 38px;color:#c4bfb0;font-size:clamp(16px,1.5vw,20px)}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.meta{display:flex;gap:clamp(24px,5vw,72px);margin-top:clamp(36px,7vh,80px);border-top:1px solid var(--line);padding-top:22px;flex-wrap:wrap}
+.meta div b{display:block;font:500 clamp(24px,3vw,40px) 'Unbounded';letter-spacing:-.04em}
+.meta div span{color:var(--mute);font-size:14px}
+/* marquee */
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;background:var(--hot);color:#140a05}
+.mq div{will-change:transform;display:flex;gap:48px;width:max-content;animation:mq 28s linear infinite;font:500 clamp(20px,3vw,34px) 'Unbounded';letter-spacing:-.03em;white-space:nowrap}
+.mq i{font-style:normal;opacity:.5}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* services */
+.pad{padding:clamp(80px,13vh,160px) 0}
+.num{font-size:13px;letter-spacing:.14em;color:var(--hot);text-transform:uppercase;margin-bottom:22px;display:block}
+h2{font-size:clamp(30px,5vw,68px);max-width:12em}
+.svc{margin-top:clamp(40px,8vh,90px);border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:70px 1.2fr 1fr 40px;gap:24px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line);transition:.35s}
+.row:hover{padding-left:18px;background:linear-gradient(90deg,#1b1f18,transparent)}
+.row .n{color:var(--mute);font:400 14px 'Unbounded'}
+.row h3{font-size:clamp(20px,2.6vw,36px)}
+.row p{color:var(--mute);font-size:16px}
+.row .ar{color:var(--hot);font-size:26px;transition:.3s}.row:hover .ar{transform:translateX(6px)}
+/* fleet */
+.fleet{min-height:130vh;padding:clamp(80px,12vh,140px) 0}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.tabs{display:flex;gap:10px;margin:36px 0 28px;flex-wrap:wrap}
+.tabs button{font:500 20px 'Unbounded';letter-spacing:-.04em;color:var(--bone);background:rgba(15,17,14,.6);border:1px solid #3a3e34;border-radius:100px;padding:14px 26px;cursor:pointer;transition:.25s}
+.tabs button:hover{border-color:var(--bone)}
+.tabs button.on{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.big{font:500 clamp(70px,12vw,170px) 'Unbounded';letter-spacing:-.06em;line-height:.9;color:var(--hot)}
+.big small{font-size:.3em;color:var(--bone);letter-spacing:-.03em;margin-left:.12em}
+#ft{max-width:26em;color:#c4bfb0;margin-top:20px;min-height:5em}
+.stage{min-height:40vh}
+/* crew */
+.crew{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,100px);align-items:end}
+.crew .q{font:500 clamp(34px,6vw,88px) 'Unbounded';letter-spacing:-.05em;line-height:.98}
+.crew .q u{text-decoration:none;color:var(--hot)}
+.crew p{color:#c4bfb0;font-size:18px}
+.crew .stamp{display:inline-block;margin-top:26px;border:1px solid var(--hot);color:var(--hot);padding:10px 18px;border-radius:100px;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+/* terms */
+.pt{margin-top:clamp(36px,6vh,70px);border-top:1px solid var(--line)}
+.pr{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.pr.h{padding:14px 0;color:var(--mute);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.pr h3{font-size:clamp(20px,2.4vw,32px)}
+.pr h3 small{display:block;font:400 14px 'Golos Text',sans-serif;letter-spacing:0;color:var(--mute);margin-top:8px}
+.pr b{font:500 clamp(20px,2.6vw,38px) 'Unbounded',sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.pr b small{font-size:.4em;color:var(--mute);margin-left:.3em;letter-spacing:0}
+.pr b.hl{color:var(--hot)}
+.pn{margin-top:28px;color:var(--mute);font-size:15px;max-width:40em}
+.alt{background:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:clamp(40px,7vh,80px);border:1px solid var(--line)}
+.cell{background:var(--ink2);padding:clamp(26px,3vw,44px);min-height:260px;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.cell:hover{background:#1e231b}
+.cell .ic{font:500 13px 'Unbounded';color:var(--hot)}
+.cell h3{font-size:clamp(20px,2vw,28px);margin:40px 0 12px}
+.cell p{color:var(--mute);font-size:16px}
+/* contact */
+.ct{text-align:left}
+.ct h2{max-width:11em}
+.tel{display:block;font:500 clamp(34px,8.2vw,128px) 'Unbounded';letter-spacing:-.06em;margin:clamp(30px,6vh,60px) 0 36px;transition:.3s;line-height:1}
+.tel:hover{color:var(--hot)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+.navr a.l{display:none}
+.row{grid-template-columns:36px 1fr 24px}.row p{grid-column:2/3;grid-row:2}
+.fl,.crew,.grid{grid-template-columns:1fr}
+.hero{align-items:flex-end;padding-top:46vh}
+.stage{min-height:46vh}.fleet{min-height:0}
+.cell{min-height:200px}
+.pr{grid-template-columns:1fr 1fr}.pr h3{grid-column:1/-1}.pr.h span:first-child{display:none}
+}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<header><div class="wrap nav">
+<a class="logo" href="#top">ТРАССА<b>27</b></a>
+<nav class="navr"><a class="l" href="#services">Услуги</a><a class="l" href="#fleet">Автопарк</a><a class="l" href="#prices">Цены</a><a class="l" href="#terms">Условия</a><a class="btn" href="tel:+79098581777">Позвонить</a></nav>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<div class="tag">Хабаровск · По всему Дальнему Востоку</div>
+<h1><span>Перевезём всё.</span><span><em>Бережно, аккуратно</em></span><span>и максимально быстро.</span></h1>
+<p class="lead">Квартирные и офисные переезды, вывоз строительного мусора, доставка стройматериалов. Грузовики от 2 до 10 тонн и бригада грузчиков, которые всегда трезвые. Возим по городу и по всему Дальнему Востоку.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/79098581777?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B0%20%D0%B2%20%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B5." target="_blank" rel="noopener">Написать в WhatsApp →</a>
+<a class="btn ghost" href="#fleet">Подобрать машину</a>
+</div>
+<div class="pills"><span>Реагируем на заявку в течение часа</span><span>Срочный выезд на заказ</span></div>
+<div class="meta">
+<div><b>2–10 т</b><span>четыре класса машин</span></div>
+<div><b>Договор</b><span>для физ. и юр. лиц</span></div>
+<div><b>Нал / безнал</b><span>оплата как удобно</span></div>
+<div><b>Весь ДВ</b><span>доставка по Дальнему Востоку</span></div>
+</div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div>
+<span>Квартирные переезды</span><i>✦</i><span>Офисные переезды</span><i>✦</i><span>Вывоз строительного мусора</span><i>✦</i><span>Доставка стройматериалов</span><i>✦</i>
+<span>Квартирные переезды</span><i>✦</i><span>Офисные переезды</span><i>✦</i><span>Вывоз строительного мусора</span><i>✦</i><span>Доставка стройматериалов</span><i>✦</i>
+</div></div>
+
+<section class="pad solid" id="services"><div class="wrap">
+<span class="num rv">01 / Услуги</span>
+<h2 class="rv">Три задачи, которые мы делаем лучше всех в городе</h2>
+<div class="svc">
+<a class="row rv" href="#contact"><span class="n">01</span><h3>Переезды квартирные и офисные</h3><p>Упаковка, разборка мебели, погрузка, перевозка, подъём на этаж. Офис переедет за выходные — в понедельник все на местах.</p><span class="ar">→</span></a>
+<a class="row rv" href="#contact"><span class="n">02</span><h3>Вывоз строительного мусора</h3><p>Грузим сами и вывозим на утилизацию. После ремонта останутся чистые стены и свободная лестничная площадка.</p><span class="ar">→</span></a>
+<a class="row rv" href="#contact"><span class="n">03</span><h3>Доставка стройматериалов</h3><p>Кирпич, газоблок, смеси, листовые материалы, пиломатериалы. Привезём к подъезду или на объект и поможем разгрузить.</p><span class="ar">→</span></a>
+</div></div></section>
+
+<section class="fleet" id="fleet"><div class="wrap fl">
+<div>
+<span class="num rv">02 / Автопарк</span>
+<h2 class="rv">Машина под ваш объём, а не наоборот</h2>
+<div class="tabs" id="tabs">
+<button data-i="0">2 т</button><button data-i="1">3 т</button><button data-i="2" class="on">5 т</button><button data-i="3">10 т</button>
+</div>
+<div class="big"><span id="bt">5</span><small>тонн</small></div>
+<p id="ft"></p>
+</div>
+<div class="stage"></div>
+</div></section>
+
+<section class="pad solid" id="prices"><div class="wrap">
+<span class="num rv">03 / Цены</span>
+<h2 class="rv">Понятные цены за час работы</h2>
+<div class="pt">
+<div class="pr h"><span>Услуга</span><span>Наличными</span><span>Безналом</span></div>
+<div class="pr rv"><h3>Грузчики<small>минимальный заказ — 2 часа</small></h3><b class="hl">1 000 ₽<small>/ час</small></b><b>1 300 ₽<small>/ час</small></b></div>
+<div class="pr rv"><h3>Машина 2 тонны<small>кузов 13 м³ · минимум 2 часа</small></h3><b class="hl">2 000 ₽<small>/ час</small></b><b>2 500 ₽<small>/ час</small></b></div>
+<div class="pr rv"><h3>Машина 3 тонны<small>минимум 2 часа</small></h3><b class="hl">2 300 ₽<small>/ час</small></b><b>2 900 ₽<small>/ час</small></b></div>
+<div class="pr rv"><h3>Машина 5 тонн<small>минимум 2 часа</small></h3><b class="hl">3 500 ₽<small>/ час</small></b><b>4 400 ₽<small>/ час</small></b></div>
+<div class="pr rv"><h3>Машина 10 тонн<small>минимум 2 часа</small></h3><b class="hl">4 500 ₽<small>/ час</small></b><b>5 700 ₽<small>/ час</small></b></div>
+</div>
+<p class="pn rv">Безналичный расчёт — по договору, для физических и юридических лиц. Точную стоимость назовём до начала работ.</p>
+</div></section>
+
+<section class="pad solid"><div class="wrap crew">
+<div><span class="num rv">04 / Бригада</span><div class="q rv">Грузчики всегда <u>трезвые</u>. Никакого перегара.</div></div>
+<div class="rv"><p>Ваши вещи, мебель и техника — в руках людей, которые приходят вовремя, работают аккуратно и вежливо. Это не обещание в рекламе, а правило компании: нетрезвый человек к вашему имуществу не прикоснётся.</p><span class="stamp">Стандарт компании</span></div>
+</div></section>
+
+<section class="pad alt" id="terms"><div class="wrap">
+<span class="num rv">05 / Условия</span>
+<h2 class="rv">Всё прозрачно и по договору</h2>
+<div class="grid">
+<div class="cell rv"><span class="ic">A</span><div><h3>Физическим лицам</h3><p>Квартирный переезд, вывоз мусора после ремонта, доставка на дачу. Стоимость называем до начала работ.</p></div></div>
+<div class="cell rv"><span class="ic">B</span><div><h3>Юридическим лицам</h3><p>Работаем по договору, предоставляем закрывающие документы. Подходит для офисов, магазинов и стройки.</p></div></div>
+<div class="cell rv"><span class="ic">C</span><div><h3>Наличная и безналичная оплата</h3><p>Рассчитывайтесь наличными на месте или переводом по счёту — как вам удобнее.</p></div></div>
+</div></div></section>
+
+<section class="pad solid" id="contact"><div class="wrap ct">
+<span class="num rv">06 / Связь</span>
+<h2 class="rv">Расскажите, что нужно перевезти</h2>
+<a class="tel rv" href="tel:+79098581777">8-909-858-1777</a>
+<div class="cta rv">
+<a class="btn" href="https://wa.me/79098581777?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B0%20%D0%B2%20%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B5." target="_blank" rel="noopener">Написать в WhatsApp →</a>
+<a class="btn ghost" href="tel:+79098581777">Позвонить</a>
+</div></div></section>
+
+<footer class="solid"><div class="wrap"><span>© ТРАССА27 · Грузоперевозки, Хабаровск</span><span>Переезды · Вывоз мусора · Доставка стройматериалов</span></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var DATA=[
+{t:'2',L:2.6,H:1.35,txt:'Квартирный переезд «однушки», мебель, техника, мелкие партии стройматериалов. Манёвренная — заедет во двор.'},
+{t:'3',L:3.3,H:1.6,txt:'Переезд «двушки», небольшой офис, доставка отделочных материалов и вывоз мусора после косметического ремонта.'},
+{t:'5',L:4.3,H:1.9,txt:'Трёхкомнатная квартира, офис на 15–20 мест, поддоны со стройматериалами, крупногабаритный мусор.'},
+{t:'10',L:5.7,H:2.3,txt:'Большие объекты: склады, магазины, поддоны газоблока и кирпича, вывоз мусора после капитального ремонта.'}
+];
+var cur=2;
+function setTab(i){cur=i;document.querySelectorAll('#tabs button').forEach(function(b,k){b.classList.toggle('on',k==i)});document.getElementById('bt').textContent=DATA[i].t;document.getElementById('ft').textContent=DATA[i].txt;}
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){setTab(+b.dataset.i)})});
+setTab(2);
+
+/* reveal */
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+/* 3D */
+var cv=document.getElementById('gl');
+if(!window.THREE){return}
+var R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return}
+R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<860?1:1.5));
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(32,1,.1,100);
+C.position.set(0,2.6,11);C.lookAt(0,.9,0);
+S.add(new THREE.HemisphereLight(0xfff1de,0x1a1d16,.9));
+var dl=new THREE.DirectionalLight(0xffffff,1.1);dl.position.set(4,7,5);S.add(dl);
+var rim=new THREE.DirectionalLight(0xff5b1f,1.6);rim.position.set(-6,3,-4);S.add(rim);
+
+var root=new THREE.Group(),inner=new THREE.Group();root.add(inner);S.add(root);
+var mBody=new THREE.MeshStandardMaterial({color:0xece6d6,roughness:.55,metalness:.1});
+var mCab=new THREE.MeshStandardMaterial({color:0xff5b1f,roughness:.4,metalness:.25});
+var mDark=new THREE.MeshStandardMaterial({color:0x14160f,roughness:.7,metalness:.3});
+var mGlass=new THREE.MeshStandardMaterial({color:0x0b0d0a,roughness:.1,metalness:.8});
+function box(w,h,d,m,x,y,z){var o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);inner.add(o);return o}
+box(1.55,.2,1.5,mDark,.95,.55,0);               /* chassis front */
+var chas=box(1,.2,1.3,mDark,0,.55,0);           /* chassis long */
+var cab=box(1.5,1.35,1.55,mCab,1.0,1.3,0);
+box(.06,.6,1.3,mGlass,1.76,1.55,0);               /* windshield */
+box(.5,.45,1.2,mGlass,1.55,1.5,0).scale.set(.01,1,1);
+box(.12,.16,1.2,mDark,1.82,.7,0);                 /* bumper */
+[-.5,.5].forEach(function(z){box(.05,.14,.28,new THREE.MeshBasicMaterial({color:0xfff1c2}),1.77,.95,z*1.1)});
+var body=new THREE.Mesh(new THREE.BoxGeometry(1,1,1),mBody);inner.add(body);
+var edge=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(1,1,1)),new THREE.LineBasicMaterial({color:0x0f110e}));body.add(edge);
+var stripe=new THREE.Mesh(new THREE.BoxGeometry(1.002,.14,1.002),mCab);body.add(stripe);stripe.position.y=-.3;
+var wheels=[];
+function wheel(){var g=new THREE.CylinderGeometry(.42,.42,.4,16);g.rotateX(Math.PI/2);var w=new THREE.Mesh(g,mDark);
+var hub=new THREE.Mesh(new THREE.CylinderGeometry(.2,.2,.42,16).rotateX(Math.PI/2),new THREE.MeshStandardMaterial({color:0xece6d6,metalness:.6,roughness:.3}));w.add(hub);inner.add(w);return w}
+var fw=[wheel(),wheel()],rw=[wheel(),wheel()],rw2=[wheel(),wheel()];
+wheels=fw.concat(rw,rw2);
+fw[0].position.set(1.15,.42,.8);fw[1].position.set(1.15,.42,-.8);
+var grid=new THREE.GridHelper(24,24,0x2a2e26,0x1c1f18);grid.position.y=.0;root.add(grid);
+var disc=new THREE.Mesh(new THREE.CircleGeometry(4.4,64),new THREE.MeshBasicMaterial({color:0x000000,transparent:true,opacity:.35}));disc.rotation.x=-Math.PI/2;disc.position.y=.01;root.add(disc);
+
+var L=DATA[2].L,H=DATA[2].H,tx=0,ty=0,mx=0,my=0,sy=0,op=1;
+function size(){var w=innerWidth,h=innerHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}
+addEventListener('resize',size);size();
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+var pos={sec:1e4,fl:{top:1e4,bottom:1e4}},lastO=-1,tk=0;
+function sc(){sy=scrollY;if(tk)return;tk=1;requestAnimationFrame(function(){tk=0;pos.sec=document.getElementById('services').getBoundingClientRect().top;var f=document.getElementById('fleet').getBoundingClientRect();pos.fl={top:f.top,bottom:f.bottom}})}
+addEventListener('scroll',sc,{passive:true});addEventListener('resize',sc);sc();
+var t0=performance.now();
+function frame(now){
+ var d=DATA[cur],k=.08;L+=(d.L-L)*k;H+=(d.H-H)*k;
+ body.scale.set(L,H,1.5);body.position.set(-L/2+.05,.65+H/2,0);
+ chas.scale.x=L+.7;chas.position.x=-L/2+.4;
+ var ax=-L+.9;
+ rw[0].position.set(ax,.42,.8);rw[1].position.set(ax,.42,-.8);
+ rw2[0].position.set(ax+(cur>=2?1.0:100),.42,.8);rw2[1].position.set(ax+(cur>=2?1.0:100),.42,-.8);
+ inner.position.x=-(1.8-L)/2;
+ wheels.forEach(function(w){w.rotation.z-=.012});
+ var mob=innerWidth<860,sec=pos.sec;
+ var fl=pos.fl;
+ var vis=(sec>0)||(fl.bottom>0&&fl.top<innerHeight*.9);
+ op+=((vis?1:0)-op)*.12;var o=Math.round(op*100)/100;if(o!==lastO){cv.style.opacity=o;lastO=o}if(op<.02&&!vis){requestAnimationFrame(frame);return}
+ var s=mob?.62:1;root.scale.setScalar(s+(mob?0:0));
+ tx=mob?0:2.4;ty=mob?2.0:0;
+ var scrollRot=sy/innerHeight;
+ var inFleet=fl.top<innerHeight*.5;
+ root.position.x+=(tx-root.position.x)*.06;root.position.y+=(ty-root.position.y)*.06;
+ var baseRot=inFleet?-.65:-.55;
+ var tr=baseRot+(inFleet?(fl.top/innerHeight)*.8:scrollRot*.7)+mx*.5+Math.sin((now-t0)/3000)*.06;
+ root.rotation.y+=(tr-root.rotation.y)*.06;
+ root.rotation.x+=((my*.12)-root.rotation.x)*.05;
+ R.render(S,C);requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
